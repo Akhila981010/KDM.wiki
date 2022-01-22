@@ -36,8 +36,8 @@ count=[5,4,4,2,2,2,2,2,2,2]
 fig=plt.figure(figsize=(10,7))
 plt.pie(count,labels=words)
 plt.show()
-output:
-https://drive.google.com/file/d/16YEFgCecKJfvhXb1C97JcauA2Hs5MO96/view?usp=sharing
+
+output: https://drive.google.com/file/d/16YEFgCecKJfvhXb1C97JcauA2Hs5MO96/view?usp=sharing
 
 Data visuzalization of first 10 common words using bar graph:
 Source code:
@@ -47,8 +47,8 @@ count=[5,4,4,2,2,2,2,2,2,2]
 # plt.bar(words,count,color=['red','blue','orange','green'])
 plt.bar(words,count)
 plt.show()
-Output:
-https://drive.google.com/file/d/1aVEyuUx2_XYXiJVrx0E-KnkWawGhzzws/view?usp=sharing
+
+Output:https://drive.google.com/file/d/1aVEyuUx2_XYXiJVrx0E-KnkWawGhzzws/view?usp=sharing
 
 Conclucions:
 Using google colab  notebook the data is read using padas library  and three data analysis task are performed  such. As visualization one with word cloud, another with pie chart lastly with a bar chart  for the given data set. 
