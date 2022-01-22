@@ -44,7 +44,6 @@ Source code:
 
 words=['.','on','can',':','[','s','and','peoples','a','understand']
 count=[5,4,4,2,2,2,2,2,2,2]
-# plt.bar(words,count,color=['red','blue','orange','green'])
 plt.bar(words,count)
 plt.show()
 
